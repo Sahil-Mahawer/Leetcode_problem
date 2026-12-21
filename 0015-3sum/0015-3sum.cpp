@@ -1,45 +1,60 @@
 class Solution {
 public:
     vector<vector<int>> threeSum(vector<int>& nums) {
-        
-     sort(nums.begin(), nums.end());
-     vector<vector<int>> ans;
-     int  find, target = 0;
+
+     sort(begin(nums), end(nums));
+
+     int target = 0;
+
      int n = nums.size();
-  
 
-     for(int i=0; i<n-2; i++){
+     vector<vector<int>> result;
 
-        if(i>0 && nums[i] == nums[i-1]) continue;
+     for(int i=0; i<n-2; i++)
+     {
 
-        find =  target - nums[i];
+        if(i>0 && nums[i] == nums[i-1]){
+            continue;
+        }
+
+        int find = target - nums[i];
 
         int start = i+1;
         int end = n-1;
 
-        while(start < end){
+        while(start < end)
+        {
+            if(nums[start] + nums[end] == find){
+                result.push_back({nums[i], nums[start], nums[end]});
 
-            if(find == nums[start] + nums[end]){
-                ans.push_back({nums[i], nums[start], nums[end]});
-            
+                while(start < end && nums[start] == nums[start+1]){
+                    start++;
+                }
 
-            while(start<end && nums[start] == nums[start+1]) continue;
-            while(start < end && nums[end] == nums[end-1]) continue;
-            
-            start++;
-            end--;
-            }
+                while(start < end && nums[end] == nums[end-1]){
 
-            else if(nums[start] + nums[end] > find){
+                    end--;
+                }
+
+                start++;
                 end--;
             }
-            else{
+
+            else if(nums[start] + nums[end] < find)
+            {
                 start++;
             }
+
+            else{
+                end--;
+            }
+
         }
-        
+
      }
 
-     return ans;
+     return result;
+
+
     }
 };
