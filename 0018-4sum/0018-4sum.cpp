@@ -31,7 +31,7 @@ public:
             int end = n-1;
 
             while(start < end){
-                long long sum = (long long )nums[start] + (long long )nums[end];
+                long long sum = nums[start] + nums[end];
                 if(sum == find2)
                 {
                     result.push_back({nums[i], nums[j], nums[start], nums[end]});
