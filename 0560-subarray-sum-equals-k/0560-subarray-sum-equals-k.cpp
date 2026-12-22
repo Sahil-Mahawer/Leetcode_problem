@@ -17,7 +17,7 @@ public:
 
             int rem = PrefixSum - k;
 
-            if(mp.find(rem) != mp.end())
+            if(mp.count(rem))
             {
                 total += mp[rem];
                 mp[PrefixSum]++;
