@@ -1,54 +1,36 @@
 class Solution {
 public:
     int longestConsecutive(vector<int>& nums) {
-        // Better Approach 
-    //     int n = nums.size();
-    //     int count = 1, longest = 1;
+            
+            int longest = 0;
 
-    //     sort(nums.begin(), nums.end());
-    //     for(int i=0; i<n-1; i++){
-
-    //         if(nums[i] == nums[i+1]) continue;
-
-    //         if(nums[i+1] - nums[i] == 1){
-
-    //             count++;
-    //         }
-    //         else{
-
-    //             count = 1;
-    //         }
-
-    //         longest = max(count,longest);
-    //     }
-
-    //     return longest;
-
-    // }
+            unordered_set<int> st(begin(nums), end(nums));
 
 
-    // Optimal Approach
+            for(auto it = st.begin(); it!= st.end(); it++)
+            {
 
-unordered_set<int> st(begin(nums), end(nums));
-        int ans = 0;
+                int num = *it;
 
-        for(auto it : st){
+                if(st.find(num-1) == st.end()) // starting point of the sequence ... iska previous element exist nhi karta 
+                {
 
-            if(st.find(it - 1) == st.end()){   // start of sequence
+                    int count = 1;
+                    int curr = num;
 
-                int count = 1;
-                int curr = it;
+                    while(st.find(curr+1) != st.end()){
+                        count++;
+                        curr++;
+                    }
+                
 
-                while(st.find(curr + 1) != st.end()){
-                    count++;
-                    curr++;
+                longest = max(longest, count);
+
                 }
-
-                ans = max(ans, count);
             }
-        }
 
-        return ans;
+
+            return longest;
     }
 
 };
