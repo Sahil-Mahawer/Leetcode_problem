@@ -113,6 +113,7 @@
 | [0752-open-the-lock](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0752-open-the-lock/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0981-time-based-key-value-store/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/1189-maximum-number-of-balloons/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/3894-traffic-signal-color/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -256,6 +257,7 @@
 | [1840-maximum-building-height](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/1840-maximum-building-height/) | Hard |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/3894-traffic-signal-color/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -430,4 +432,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0523-continuous-subarray-sum](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0523-continuous-subarray-sum/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3894-traffic-signal-color](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/3894-traffic-signal-color/) | Easy |
 <!---LeetCode Topics End-->
