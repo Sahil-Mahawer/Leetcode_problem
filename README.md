@@ -25,6 +25,7 @@
 | [0200-number-of-islands](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0200-number-of-islands/) | Medium |
 | [0217-contains-duplicate](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0217-contains-duplicate/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0238-product-of-array-except-self/) | Medium |
+| [0283-move-zeroes](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0283-move-zeroes/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0523-continuous-subarray-sum](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0523-continuous-subarray-sum/) | Medium |
@@ -117,6 +118,7 @@
 | [0141-linked-list-cycle](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0141-linked-list-cycle/) | Easy |
 | [0143-reorder-list](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0143-reorder-list/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0283-move-zeroes](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0283-move-zeroes/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0567-permutation-in-string](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0567-permutation-in-string/) | Medium |
 ## Divide and Conquer
