@@ -1,26 +1,35 @@
 class Solution {
 public:
     bool check(vector<int>& nums) {
+        
+        // [3,4,5,1,2]
+        // in rotated sorted array Every next element is greater than or equal to the previous element. Thi rule we can break Atmost 1 time 
+        // here 
+        /* 
+            count = 0; 
 
-        vector<int> sorted = nums;
-        int n= nums.size();
+            3 < 4
+            4 < 5
+            5 < 1  x Rule Break  --> count++
+            1 < 2
+            2 < 3 --> for rotated array check last element with first ..  arr[index] <= arr[(index+1) % n] 
 
-        sort(sorted.begin(), sorted.end());
+            if count <=1 return true else false
+            
+        */
 
-        for (int rotate = 0; rotate <= n; rotate++) {
-            bool is_sorted = true;
-            for (int i = 0; i < n; i++) {
+        int n = nums.size();
+        int count= 0;
 
-                if (sorted[i] != nums[(i + rotate) % n]) {
-                    is_sorted = false;
-                    break;
-                }
-            }
 
-            if (is_sorted == true) {
-                return true;
+        for(int i=0; i<n; i++)
+        {
+
+            if(nums[i] > nums[(i+1)%n]){  // check how many times the rule break 
+                count++;
             }
         }
-        return false;
+
+        return count<=1; 
     }
 };
