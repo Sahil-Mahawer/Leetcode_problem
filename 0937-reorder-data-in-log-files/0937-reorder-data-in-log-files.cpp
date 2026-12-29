@@ -1,7 +1,4 @@
-class Solution {
-public:
-
-    bool compare(string log1, string log2)
+  bool compare(string log1, string log2)
     {
         string content1 = log1.substr(log1.find(' ') + 1);
         string content2 = log2.substr(log2.find(' ') + 1);
@@ -14,6 +11,8 @@ public:
         return log1 < log2;
     }
 
+class Solution {
+public:
 
     vector<string> reorderLogFiles(vector<string>& logs) {
         
@@ -32,13 +31,7 @@ public:
             }
         }
 
-        sort(Letter_log.begin(), Letter_log.end(), 
-        
-            [this] (string a, string b)
-            {
-                return compare(a,b);
-            }
-        );
+        sort(Letter_log.begin(), Letter_log.end(), compare);
 
 
         for(int i=0; i<Digit_log.size(); i++){
