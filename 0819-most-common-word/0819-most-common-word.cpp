@@ -39,6 +39,8 @@ public:
             }
         }
 
+        // last word ko process karne ke liya
+        // pichla For loop toh end hojayga jb index cross karega toh .... last word reh jaayga process hone se uske liya algg se process krenge ham 
         if(word != ""){
 
             if(st.find(word) == st.end()){
