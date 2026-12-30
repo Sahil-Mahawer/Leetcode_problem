@@ -118,6 +118,7 @@
 | [0076-minimum-window-substring](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0076-minimum-window-substring/) | Hard |
 | [0125-valid-palindrome](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0242-valid-anagram/) | Easy |
+| [0394-decode-string](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0394-decode-string/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0468-validate-ip-address](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0468-validate-ip-address/) | Medium |
 | [0567-permutation-in-string](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0567-permutation-in-string/) | Medium |
@@ -246,6 +247,7 @@
 | [0084-largest-rectangle-in-histogram](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0143-reorder-list](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0143-reorder-list/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0394-decode-string](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0394-decode-string/) | Medium |
 | [0739-daily-temperatures](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0739-daily-temperatures/) | Medium |
 | [0853-car-fleet](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0853-car-fleet/) | Medium |
 ## Monotonic Stack
@@ -310,6 +312,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0143-reorder-list](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0143-reorder-list/) | Medium |
 | [0206-reverse-linked-list](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0206-reverse-linked-list/) | Easy |
+| [0394-decode-string](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0394-decode-string/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
