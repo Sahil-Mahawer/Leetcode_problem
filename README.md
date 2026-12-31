@@ -39,6 +39,7 @@
 | [0523-continuous-subarray-sum](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0542-01-matrix](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0542-01-matrix/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0621-task-scheduler](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0621-task-scheduler/) | Medium |
 | [0704-binary-search](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0704-binary-search/) | Easy |
 | [0713-subarray-product-less-than-k](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0739-daily-temperatures](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0739-daily-temperatures/) | Medium |
@@ -82,6 +83,7 @@
 | [0523-continuous-subarray-sum](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0567-permutation-in-string](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0567-permutation-in-string/) | Medium |
+| [0621-task-scheduler](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0621-task-scheduler/) | Medium |
 | [0752-open-the-lock](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0752-open-the-lock/) | Medium |
 | [0819-most-common-word](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0819-most-common-word/) | Easy |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
@@ -103,6 +105,7 @@
 | [0242-valid-anagram](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0268-missing-number/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0621-task-scheduler](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0621-task-scheduler/) | Medium |
 | [0853-car-fleet](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0853-car-fleet/) | Medium |
 | [0937-reorder-data-in-log-files](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0937-reorder-data-in-log-files/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -163,6 +166,7 @@
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0621-task-scheduler](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0621-task-scheduler/) | Medium |
 | [1046-last-stone-weight](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/1046-last-stone-weight/) | Easy |
 ## Bucket Sort
 | Problem Name | Difficulty |
@@ -172,6 +176,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0621-task-scheduler](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0621-task-scheduler/) | Medium |
 | [0819-most-common-word](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0819-most-common-word/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/1189-maximum-number-of-balloons/) | Easy |
 ## Quickselect
@@ -228,6 +233,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0011-container-with-most-water/) | Medium |
+| [0621-task-scheduler](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0621-task-scheduler/) | Medium |
 | [1833-maximum-ice-cream-bars](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/1833-maximum-ice-cream-bars/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 ## Dynamic Programming
