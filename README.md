@@ -16,6 +16,7 @@
 | [0042-trapping-rain-water](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0042-trapping-rain-water/) | Hard |
 | [0049-group-anagrams](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0049-group-anagrams/) | Medium |
 | [0053-maximum-subarray](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0053-maximum-subarray/) | Medium |
+| [0056-merge-intervals](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0056-merge-intervals/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
@@ -96,6 +97,7 @@
 | [0015-3sum](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0018-4sum/) | Medium |
 | [0049-group-anagrams](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0049-group-anagrams/) | Medium |
+| [0056-merge-intervals](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0056-merge-intervals/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0088-merge-sorted-array/) | Easy |
 | [0217-contains-duplicate](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0242-valid-anagram/) | Easy |
@@ -457,4 +459,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3894-traffic-signal-color](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/3894-traffic-signal-color/) | Easy |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0056-merge-intervals](https://github.com/Sahil-Mahawer/Leetcode_problem/tree/main/0056-merge-intervals/) | Medium |
 <!---LeetCode Topics End-->
